@@ -1,0 +1,42 @@
+-Danh sách phát của tôi :
++ Tự tạo riêng của cá nhân\
++ Nếu thêm 1 playlist có sẵn váo thì khong có quyền xoá bài nhạc
+
+-Player:
++Phần danh sách phát chưa làm xong
++Chưa đi tới lui
++chưa trộn bài
++ những bài vip không nghe được
+
+-----danh sách phát:
++TH 1: đang phát 1 playlist 
+user play 1 playlist
+nếu ở chế độ không random:
+-phát từ đầu tới cuối
+nếu ở chế độ random:
+-tạo danh sách phát random
+phát từ đầu dến cuối
+
++Nếu phát 1 bài ở ngoài :
+-Tạo danh sách nhạc liên quan từ server
+
++ Nếu phát 1 bài thuộc danh sách phát 
+-Lấy danh sách đó.
+=> Play 1 bài nhạc tại trang /playlist
+
+
+
+
+
+
+
+
+
+
+-Xếp hạng:
++Theo tháng: 
+Lấy 20 bài hát dc ngeh nhiều nhất theo tháng
++Theo tuần:
+chia ra 3 khu vực : VN, Ú-UK,Kpop
+lấy 20 bài có lượt nghe nhiều nhất.
+ 

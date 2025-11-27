@@ -1,0 +1,69 @@
+.element_head {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: 2rem 0;
+}
+.element_head button {
+  background-color: transparent;
+  font-size: 1.5rem;
+}
+.element_head h1 {
+  font-size: 2rem;
+  color: #32323d;
+}
+.element {
+  padding: 10px;
+  color: white;
+  margin-top: 20px;
+}
+.card_container {
+  display: flex;
+  // gap: 30px;
+  flex-wrap: wrap;
+  // width: 100%;
+}
+.playlist_name {
+  width: 100%;
+  display: block;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--footer-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: Inter, sans-serif;
+  &:hover {
+    color: #3587ff;
+  }
+}
+.playlist_description {
+  width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
+  font-size: 1.45rem;
+  // font-weight: 700;
+  color: var(--text-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: Inter, sans-serif;
+  
+}
+
+.show_all {
+  color: #00000094;
+  font-size: 15px;
+  .icon {
+    margin-left: 10px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .card_container {
+    overflow-x: auto;
+    .card_item{
+      width: 50%;
+    }
+  }
+}
